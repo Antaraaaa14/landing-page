@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVARA is a digital solutions and technology partner crafting resilient web platforms, thoughtful interfaces, and modern software architecture.">
+  <title>NOVARA — Digital Solutions &amp; Technology</title>
+
+  <!-- Inline SVG Favicon to prevent 404 console requests -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F172A'/%3E%3Cpath d='M9 23V9h3.4l7.2 9.4V9H23v14h-3.4l-7.2-9.4V23H9z' fill='%23FFFFFF'/%3E%3Crect x='20.5' y='9' width='2.5' height='2.5' fill='%233B82F6'/%3E%3C/svg%3E">
+
+  <!-- Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================
+       A. NAVIGATION BAR
+  ========================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="NOVARA Home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect width="28" height="28" rx="4" fill="#0F172A"/>
+          <path d="M8 20V8H10.8L17.2 16.2V8H20V20H17.2L10.8 11.8V20H8Z" fill="#FFFFFF"/>
+          <rect x="17.2" y="8" width="2.8" height="2.8" fill="#1D4ED8"/>
+        </svg>
+        <span class="brand-name">NOVARA</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#approach" class="nav-link">Our Approach</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta" data-focus-contact>Get Started</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#services" class="mobile-nav-link">Services</a></li>
+        <li><a href="#approach" class="mobile-nav-link">Our Approach</a></li>
+        <li><a href="#why-us" class="mobile-nav-link">Why NOVARA</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="#contact" class="btn btn-primary btn-full" data-focus-contact>Get Started</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- =========================
+         B. HERO SECTION
+    ========================== -->
+    <section class="hero section-light" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Digital Solutions &amp; Technology
+          </p>
+          <h1 id="hero-heading" class="hero-title">
+            Engineering digital products built for clarity and scale.
+          </h1>
+          <p class="hero-description">
+            NOVARA partners with forward-thinking organisations to design, build, and evolve modern web platforms, interfaces, and resilient software systems.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary" data-focus-contact>
+              Start a Project
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
+          </div>
+
+          <dl class="hero-pillars" aria-label="Core Engineering Standards">
+            <div class="hero-pillar">
+              <dt>Architecture</dt>
+              <dd>Modular &amp; Maintainable</dd>
+            </div>
+            <div class="hero-pillar">
+              <dt>Design System</dt>
+              <dd>Accessible by Default</dd>
+            </div>
+            <div class="hero-pillar">
+              <dt>Performance</dt>
+              <dd>Fast Across Devices</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media reveal">
+          <div class="media-frame">
+            <img
+              src="assets/images/hero-visual.jpg"
+              alt="Architectural geometric composition of frosted glass, brushed aluminum, deep charcoal blocks, and translucent blue prism representing NOVARA's modular engineering"
+              width="1200"
+              height="900"
+              loading="eager"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="media-caption">
+            <span class="mono-label">SYSTEMS / 01</span>
+            <span>Structured software architecture &amp; precision interface design</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================
+         C. ABOUT SECTION
+    ========================== -->
+    <section class="section section-tinted" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <figure class="about-media reveal">
+            <div class="media-frame">
+              <img
+                src="assets/images/about-studio.jpg"
+                alt="Minimalist architectural studio workspace with natural daylight, stone and oak table, sleek aluminum laptop, and notebook"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </figure>
+
+          <div class="about-content reveal">
+            <span class="section-index">01 / ABOUT NOVARA</span>
+            <h2 id="about-heading" class="section-title">
+              Thoughtful technology grounded in real business outcomes.
+            </h2>
+            <p class="lead-text">
+              We believe great digital products feel effortless to use because every architectural decision behind them has been carefully engineered.
+            </p>
+            <p class="body-text">
+              NOVARA is an independent digital solutions and technology practice focused on bridging strategic clarity with dependable execution. Rather than layering unnecessary complexity, we build clean web applications, intuitive user interfaces, and tailored digital workflows that teams can rely on and grow with over time.
+            </p>
+
+            <div class="about-principles">
+              <div class="principle-item">
+                <span class="principle-code">A1</span>
+                <div>
+                  <h3 class="principle-title">Clarity Over Noise</h3>
+                  <p class="principle-text">Every layout, interaction, and line of code serves a clear purpose for the end user.</p>
+                </div>
+              </div>
+              <div class="principle-item">
+                <span class="principle-code">A2</span>
+                <div>
+                  <h3 class="principle-title">Built to Endure</h3>
+                  <p class="principle-text">Clean standards-based engineering ensures your platform remains maintainable as requirements evolve.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         D. SERVICES SECTION
+    ========================== -->
+    <section class="section section-light" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-index">02 / SERVICES</span>
+          <div class="section-intro-row">
+            <h2 id="services-heading" class="section-title">
+              Focused capabilities across design and engineering.
+            </h2>
+            <p class="section-subtitle">
+              From responsive web platforms to long-term technical advisory, our services are structured to move ideas from concept to dependable production systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M8 9L4 12L8 15M16 9L20 12L16 15M13.5 6L10.5 18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="service-number">01</span>
+            </div>
+            <h3 class="service-title">Web Development</h3>
+            <p class="service-description">
+              Fast, responsive, and standards-compliant websites and web applications built with clean semantic architecture, reliable performance, and cross-device precision.
+            </p>
+            <ul class="service-tags" aria-label="Web Development focus areas">
+              <li>Responsive Architecture</li>
+              <li>Clean Front-End &amp; Full-Stack</li>
+              <li>Performance Tuning</li>
+            </ul>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="3.5" y="4" width="17" height="16" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M3.5 9.5H20.5M9.5 9.5V20" stroke="currentColor" stroke-width="1.75"/>
+                </svg>
+              </div>
+              <span class="service-number">02</span>
+            </div>
+            <h3 class="service-title">UI/UX Design</h3>
+            <p class="service-description">
+              Human-centred interface design, structured information architecture, and cohesive component systems that make complex digital tools intuitive and effortless to navigate.
+            </p>
+            <ul class="service-tags" aria-label="UI/UX Design focus areas">
+              <li>Interface Systems</li>
+              <li>User Flows &amp; Prototyping</li>
+              <li>Accessibility Standards</li>
+            </ul>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3.5L20 8V16L12 20.5L4 16V8L12 3.5Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+                  <path d="M4 8L12 12.5L20 8M12 12.5V20.5" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="service-number">03</span>
+            </div>
+            <h3 class="service-title">Digital Solutions</h3>
+            <p class="service-description">
+              End-to-end digital platforms and tailored workflow systems designed to unify operations, streamline customer touchpoints, and support measurable business growth.
+            </p>
+            <ul class="service-tags" aria-label="Digital Solutions focus areas">
+              <li>Workflow Automation</li>
+              <li>Custom Portals</li>
+              <li>System Integration</li>
+            </ul>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <div class="service-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.75"/>
+                  <path d="M12 7.5V12L15 14" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <span class="service-number">04</span>
+            </div>
+            <h3 class="service-title">Technology Consulting</h3>
+            <p class="service-description">
+              Practical technical guidance on architecture planning, stack selection, code quality audits, and modernisation roadmaps to help teams invest with confidence.
+            </p>
+            <ul class="service-tags" aria-label="Technology Consulting focus areas">
+              <li>Technical Roadmaps</li>
+              <li>Architecture Audits</li>
+              <li>Modernisation Strategy</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         E. OUR APPROACH SECTION
+    ========================== -->
+    <section class="section section-tinted" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-index">03 / OUR APPROACH</span>
+          <div class="section-intro-row">
+            <h2 id="approach-heading" class="section-title">
+              A disciplined four-stage process from discovery to launch.
+            </h2>
+            <p class="section-subtitle">
+              We replace guesswork with transparent milestones so every decision stays aligned with your users, timeline, and technical goals.
+            </p>
+          </div>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <div class="process-header">
+              <span class="process-number">01</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Understand</h3>
+            <p class="process-description">
+              We start by listening carefully—mapping business goals, user needs, technical constraints, and opportunities before writing a single line of code.
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-header">
+              <span class="process-number">02</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Plan</h3>
+            <p class="process-description">
+              We define clear information architecture, technical specifications, and delivery milestones so the entire scope is transparent and predictable.
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-header">
+              <span class="process-number">03</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Design</h3>
+            <p class="process-description">
+              We craft crisp visual hierarchies, responsive layouts, and accessible interaction patterns validated across mobile and desktop viewports.
+            </p>
+          </li>
+
+          <li class="process-step reveal">
+            <div class="process-header">
+              <span class="process-number">04</span>
+              <span class="process-line" aria-hidden="true"></span>
+            </div>
+            <h3 class="process-title">Build</h3>
+            <p class="process-description">
+              We engineer clean, modular, thoroughly tested software focused on speed, stability, and long-term maintainability after launch.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================
+         F. WHY CHOOSE US SECTION
+    ========================== -->
+    <section class="section section-light" id="why-us" aria-labelledby="why-heading">
+      <div class="container why-layout">
+        <div class="why-intro reveal">
+          <span class="section-index">04 / WHY CHOOSE US</span>
+          <h2 id="why-heading" class="section-title">
+            Standards you can see in every detail.
+          </h2>
+          <p class="body-text">
+            Clients work with NOVARA when they want a dependable technology partner who treats usability, code quality, and responsiveness as foundational requirements—never afterthoughts.
+          </p>
+          <a href="#contact" class="text-link" data-focus-contact>
+            Discuss your requirements
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="why-list">
+          <article class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M5 20C5.8 16.5 8.5 14.5 12 14.5C15.5 14.5 18.2 16.5 19 20" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">User-focused design</h3>
+              <p class="why-description">
+                Every interface begins with how real people read, scan, and act—prioritising clear hierarchy, legible typography, and effortless navigation on both mobile and desktop screens.
+              </p>
+            </div>
+          </article>
+
+          <article class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M9 12L11.2 14.2L15.5 9.8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 3L19.5 6.2V11.8C19.5 16.4 16.3 19.9 12 21C7.7 19.9 4.5 16.4 4.5 11.8V6.2L12 3Z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">Quality development</h3>
+              <p class="why-description">
+                We write clean, semantic, well-structured code backed by careful cross-device verification, ensuring smooth performance without bloated scripts or brittle layouts.
+              </p>
+            </div>
+          </article>
+
+          <article class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <path d="M4 17L10 11L14 15L20 8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M15.5 8H20V12.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">Modern technology</h3>
+              <p class="why-description">
+                We select proven, modern web standards and scalable engineering patterns that deliver fast load times, strong accessibility, and future-ready extensibility.
+              </p>
+            </div>
+          </article>
+
+          <article class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="5" width="16" height="14" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
+                <path d="M8 10H16M8 14H13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="why-copy">
+              <h3 class="why-title">Reliable solutions</h3>
+              <p class="why-description">
+                Consistent communication, transparent documentation, and resilient engineering practices mean your digital platform performs dependably well beyond launch day.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         G. CONTACT / CTA SECTION
+    ========================== -->
+    <section class="section section-tinted" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <span class="section-index">05 / CONTACT</span>
+          <h2 id="contact-heading" class="section-title">
+            Ready to build something dependable?
+          </h2>
+          <p class="body-text">
+            Share a brief overview of your goals, timeline, or technical challenge. Our team reviews every project inquiry carefully to outline clear next steps.
+          </p>
+
+          <div class="contact-cta-wrap">
+            <button type="button" class="btn btn-primary" id="focus-form-btn">
+              Start Your Inquiry
+              <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="contact-meta">
+            <div class="contact-meta-item">
+              <span class="meta-label">Engagement Scope</span>
+              <p class="meta-value">Web Platforms, UI/UX Systems &amp; Advisory</p>
+            </div>
+            <div class="contact-meta-item">
+              <span class="meta-label">Response Window</span>
+              <p class="meta-value">Structured reply within one business day</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-panel reveal">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="full-name" class="form-label">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  class="form-control"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                  aria-describedby="full-name-error"
+                >
+                <p class="field-error" id="full-name-error" role="alert" aria-live="polite"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                  aria-describedby="email-error"
+                >
+                <p class="field-error" id="email-error" role="alert" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="service" class="form-label">Area of Interest</label>
+              <select id="service" name="service" class="form-control form-select">
+                <option value="Web Development">Web Development</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="Digital Solutions">Digital Solutions</option>
+                <option value="Technology Consulting">Technology Consulting</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Project Overview <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-control form-textarea"
+                rows="4"
+                placeholder="Tell us briefly about your project, goals, or technical needs..."
+                required
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="field-error" id="message-error" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+              <p class="form-note">Fields marked with * are required. Client-side validation confirms your inquiry before submission.</p>
+            </div>
+          </form>
+
+          <!-- Success Feedback State -->
+          <div class="form-success" id="form-success" hidden role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 13L9.5 17.5L19 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="success-title">Message received</h3>
+            <p class="success-text" id="success-summary">
+              Thank you for reaching out to NOVARA. Your inquiry has been validated and recorded.
+            </p>
+            <button type="button" class="btn btn-secondary btn-sm" id="reset-form-btn">
+              Send Another Inquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       H. FOOTER
+  ========================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand brand-light" aria-label="NOVARA Back to Top">
+            <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect width="28" height="28" rx="4" fill="#FFFFFF"/>
+              <path d="M8 20V8H10.8L17.2 16.2V8H20V20H17.2L10.8 11.8V20H8Z" fill="#0F172A"/>
+              <rect x="17.2" y="8" width="2.8" height="2.8" fill="#1D4ED8"/>
+            </svg>
+            <span class="brand-name">NOVARA</span>
+          </a>
+          <p class="footer-tagline">
+            Digital solutions, web engineering, and interface design crafted for clarity, speed, and long-term reliability.
+          </p>
+        </div>
+
+        <div class="footer-nav-group">
+          <div class="footer-col">
+            <h3 class="footer-heading">Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#approach">Our Approach</a></li>
+              <li><a href="#why-us">Why Choose Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Capabilities</h3>
+            <ul class="footer-links">
+              <li><a href="#services">Web Development</a></li>
+              <li><a href="#services">UI/UX Design</a></li>
+              <li><a href="#services">Digital Solutions</a></li>
+              <li><a href="#services">Technology Consulting</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; <span id="current-year">2026</span> NOVARA. All rights reserved.</p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          Back to top
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 12.5V3.5M8 3.5L4 7.5M8 3.5L12 7.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
